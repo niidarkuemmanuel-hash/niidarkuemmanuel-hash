@@ -43,7 +43,7 @@ I enjoy working at the intersection of analytics, technology and creative design
 
 ## Featured Projects
 
-### 01. Retail Intelligence 2.0
+### 01. Retail Intelligence 2.1
 
 An interactive business intelligence dashboard analysing 2,400 simulated retail transactions across four Ghanaian cities.
 
@@ -59,7 +59,23 @@ An interactive business intelligence dashboard analysing 2,400 simulated retail 
 
 ---
 
-### 02. Global Residential Investment Analysis
+### 02. Customer Shopping Behavior Analysis
+
+An end-to-end exploratory data analysis project using
+3,060 simulated retail transaction records.
+
+- Data cleaning and quality validation
+- Customer purchasing behaviour analysis
+- Product, channel and monthly sales performance
+- Reproducible Jupyter notebook
+- Seven automated analytical tests
+
+**Tools:** Python, Pandas, NumPy, Matplotlib and Jupyter
+
+[View Repository](https://github.com/niidarkuemmanuel-hash/customer-shopping-eda)
+
+---
+### 03. Global Residential Investment Analysis
 
 A collaborative academic project examining residential property markets in Melbourne, Mumbai and Lagos through predictive analytics and statistical modelling.
 
@@ -74,7 +90,7 @@ A collaborative academic project examining residential property markets in Melbo
 
 ---
 
-### 03. Professional Portfolio Website
+### 04. Professional Portfolio Website
 
 A responsive personal portfolio showcasing my work in Business Analytics, Graphic Design and Frontend Development.
 
